@@ -478,5 +478,55 @@
         "trailing_stop": 667.16,
         "take_profit": 1190.86,
         "confidence": 50.0
+    },
+    "RELIANCE.NS": {
+        "entry_date": "2026-12-04",
+        "entry_price": 1335.7,
+        "current_price": 1341.6,
+        "highest_price": 1341.5999755859375,
+        "initial_stop": 1308.99,
+        "trailing_stop": 1321.47,
+        "take_profit": 1879.04,
+        "confidence": 50.0
+    },
+    "ABBOTINDIA.NS": {
+        "entry_date": "2026-12-04",
+        "entry_price": 28470.0,
+        "current_price": 27760.0,
+        "highest_price": 28470.0,
+        "initial_stop": 26403.42,
+        "trailing_stop": 26403.42,
+        "take_profit": 35726.9,
+        "confidence": 50.0
+    },
+    "FSL.NS": {
+        "entry_date": "2026-12-04",
+        "entry_price": 287.65,
+        "current_price": 292.25,
+        "highest_price": 292.25,
+        "initial_stop": 273.4,
+        "trailing_stop": 287.86,
+        "take_profit": 448.77,
+        "confidence": 50.0
+    },
+    "KAJARIACER.NS": {
+        "entry_date": "2026-12-04",
+        "entry_price": 1249.1,
+        "current_price": 1207.2,
+        "highest_price": 1249.1,
+        "initial_stop": 1136.45,
+        "trailing_stop": 1136.45,
+        "take_profit": 1565.6,
+        "confidence": 50.0
+    },
+    "METROPOLIS.NS": {
+        "entry_date": "2026-12-04",
+        "entry_price": 625.7,
+        "current_price": 620.3,
+        "highest_price": 625.7,
+        "initial_stop": 533.21,
+        "trailing_stop": 533.21,
+        "take_profit": 662.66,
+        "confidence": 50.0
     }
 }
