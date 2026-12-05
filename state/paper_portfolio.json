@@ -2,7 +2,7 @@
     "JUSTDIAL.NS": {
         "entry_date": "2026-10-22",
         "entry_price": 759.8,
-        "current_price": 694.75,
+        "current_price": 693.95,
         "highest_price": 759.8,
         "initial_stop": 644.48,
         "trailing_stop": 644.48,
@@ -12,7 +12,7 @@
     "HESTERBIO.NS": {
         "entry_date": "2026-11-05",
         "entry_price": 2418.7,
-        "current_price": 2291.7,
+        "current_price": 2307.0,
         "highest_price": 2418.7,
         "initial_stop": 1995.51,
         "trailing_stop": 1995.51,
@@ -52,7 +52,7 @@
     "PRINCEPIPE.NS": {
         "entry_date": "2026-11-13",
         "entry_price": 318.9,
-        "current_price": 270.95,
+        "current_price": 271.5,
         "highest_price": 318.9,
         "initial_stop": 268.37,
         "trailing_stop": 268.37,
@@ -289,16 +289,6 @@
         "take_profit": 204.44,
         "confidence": 50.0
     },
-    "GRANULES.NS": {
-        "entry_date": "2026-12-01",
-        "entry_price": 823.95,
-        "current_price": 823.55,
-        "highest_price": 834.0,
-        "initial_stop": 759.56,
-        "trailing_stop": 821.49,
-        "take_profit": 1098.24,
-        "confidence": 50.0
-    },
     "KFINTECH.NS": {
         "entry_date": "2026-12-01",
         "entry_price": 973.6,
@@ -367,16 +357,6 @@
         "initial_stop": 1840.67,
         "trailing_stop": 1840.67,
         "take_profit": 2850.11,
-        "confidence": 50.0
-    },
-    "BAJAJHLDNG.NS": {
-        "entry_date": "2026-12-04",
-        "entry_price": 12108.0,
-        "current_price": 12015.0,
-        "highest_price": 12113.0,
-        "initial_stop": 10790.98,
-        "trailing_stop": 11931.24,
-        "take_profit": 13704.86,
         "confidence": 50.0
     },
     "BANKINDIA.NS": {
@@ -492,7 +472,7 @@
     "ABBOTINDIA.NS": {
         "entry_date": "2026-12-04",
         "entry_price": 28470.0,
-        "current_price": 27760.0,
+        "current_price": 27675.0,
         "highest_price": 28470.0,
         "initial_stop": 26403.42,
         "trailing_stop": 26403.42,
@@ -522,7 +502,7 @@
     "METROPOLIS.NS": {
         "entry_date": "2026-12-04",
         "entry_price": 625.7,
-        "current_price": 620.3,
+        "current_price": 616.25,
         "highest_price": 625.7,
         "initial_stop": 533.21,
         "trailing_stop": 533.21,
