@@ -2,7 +2,7 @@
     "JUSTDIAL.NS": {
         "entry_date": "2026-10-22",
         "entry_price": 759.8,
-        "current_price": 693.95,
+        "current_price": 694.75,
         "highest_price": 759.8,
         "initial_stop": 644.48,
         "trailing_stop": 644.48,
@@ -12,7 +12,7 @@
     "HESTERBIO.NS": {
         "entry_date": "2026-11-05",
         "entry_price": 2418.7,
-        "current_price": 2307.0,
+        "current_price": 2291.7,
         "highest_price": 2418.7,
         "initial_stop": 1995.51,
         "trailing_stop": 1995.51,
@@ -52,7 +52,7 @@
     "PRINCEPIPE.NS": {
         "entry_date": "2026-11-13",
         "entry_price": 318.9,
-        "current_price": 271.5,
+        "current_price": 270.95,
         "highest_price": 318.9,
         "initial_stop": 268.37,
         "trailing_stop": 268.37,
@@ -472,7 +472,7 @@
     "ABBOTINDIA.NS": {
         "entry_date": "2026-12-04",
         "entry_price": 28470.0,
-        "current_price": 27675.0,
+        "current_price": 27760.0,
         "highest_price": 28470.0,
         "initial_stop": 26403.42,
         "trailing_stop": 26403.42,
@@ -502,11 +502,21 @@
     "METROPOLIS.NS": {
         "entry_date": "2026-12-04",
         "entry_price": 625.7,
-        "current_price": 616.25,
+        "current_price": 620.3,
         "highest_price": 625.7,
         "initial_stop": 533.21,
         "trailing_stop": 533.21,
         "take_profit": 662.66,
+        "confidence": 50.0
+    },
+    "BAJAJHLDNG.NS": {
+        "entry_date": "2026-12-05",
+        "entry_price": 12015.0,
+        "current_price": 12015.0,
+        "highest_price": 12015.0,
+        "initial_stop": 10790.06,
+        "trailing_stop": 10790.06,
+        "take_profit": 13907.88,
         "confidence": 50.0
     }
 }
