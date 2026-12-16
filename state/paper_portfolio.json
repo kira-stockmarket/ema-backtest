@@ -438,5 +438,95 @@
         "trailing_stop": 1956.55,
         "take_profit": 3224.62,
         "confidence": 50.0
+    },
+    "HINDPETRO.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 390.5,
+        "current_price": 390.5,
+        "highest_price": 390.5,
+        "initial_stop": 379.48,
+        "trailing_stop": 379.48,
+        "take_profit": 624.78,
+        "confidence": 50.0
+    },
+    "BAJAJ-AUTO.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 10763.0,
+        "current_price": 10480.0,
+        "highest_price": 10763.0,
+        "initial_stop": 10272.23,
+        "trailing_stop": 10272.23,
+        "take_profit": 15555.26,
+        "confidence": 50.0
+    },
+    "BAJAJHLDNG.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 11972.0,
+        "current_price": 11736.0,
+        "highest_price": 11972.0,
+        "initial_stop": 10842.95,
+        "trailing_stop": 10842.95,
+        "take_profit": 14560.13,
+        "confidence": 50.0
+    },
+    "BHARATFORG.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 1975.0,
+        "current_price": 1932.2,
+        "highest_price": 1975.0,
+        "initial_stop": 1819.46,
+        "trailing_stop": 1819.46,
+        "take_profit": 3015.16,
+        "confidence": 50.0
+    },
+    "MPHASIS.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 2524.8,
+        "current_price": 2462.0,
+        "highest_price": 2524.8,
+        "initial_stop": 2402.04,
+        "trailing_stop": 2402.04,
+        "take_profit": 3208.88,
+        "confidence": 50.0
+    },
+    "ELGIEQUIP.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 579.65,
+        "current_price": 573.2,
+        "highest_price": 579.65,
+        "initial_stop": 550.83,
+        "trailing_stop": 550.83,
+        "take_profit": 834.23,
+        "confidence": 50.0
+    },
+    "ENDURANCE.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 3022.3,
+        "current_price": 2969.9,
+        "highest_price": 3022.3,
+        "initial_stop": 2563.82,
+        "trailing_stop": 2563.82,
+        "take_profit": 4493.98,
+        "confidence": 50.0
+    },
+    "GHCL.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 449.45,
+        "current_price": 443.45,
+        "highest_price": 449.45,
+        "initial_stop": 442.52,
+        "trailing_stop": 442.52,
+        "take_profit": 750.81,
+        "confidence": 50.0
+    },
+    "GRANULES.NS": {
+        "entry_date": "2026-12-16",
+        "entry_price": 864.9,
+        "current_price": 854.2,
+        "highest_price": 864.9,
+        "initial_stop": 766.38,
+        "trailing_stop": 766.38,
+        "take_profit": 1139.19,
+        "confidence": 50.0
     }
 }
