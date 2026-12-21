@@ -498,5 +498,15 @@
         "trailing_stop": 2123.46,
         "take_profit": 3245.56,
         "confidence": 50.0
+    },
+    "POLYMED.NS": {
+        "entry_date": "2026-12-21",
+        "entry_price": 1834.2,
+        "current_price": 1885.8,
+        "highest_price": 1885.800048828125,
+        "initial_stop": 1599.16,
+        "trailing_stop": 1857.5,
+        "take_profit": 2700.63,
+        "confidence": 50.0
     }
 }
