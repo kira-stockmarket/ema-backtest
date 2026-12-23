@@ -428,5 +428,15 @@
         "trailing_stop": 384.63,
         "take_profit": 615.19,
         "confidence": 50.0
+    },
+    "BIOCON.NS": {
+        "entry_date": "2026-12-23",
+        "entry_price": 432.2,
+        "current_price": 427.5,
+        "highest_price": 432.2,
+        "initial_stop": 383.06,
+        "trailing_stop": 383.06,
+        "take_profit": 649.99,
+        "confidence": 50.0
     }
 }
