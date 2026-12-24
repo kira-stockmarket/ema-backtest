@@ -2,7 +2,7 @@
     "JUSTDIAL.NS": {
         "entry_date": "2026-10-22",
         "entry_price": 759.8,
-        "current_price": 670.25,
+        "current_price": 672.5,
         "highest_price": 759.8,
         "initial_stop": 644.48,
         "trailing_stop": 644.48,
@@ -12,7 +12,7 @@
     "HESTERBIO.NS": {
         "entry_date": "2026-11-05",
         "entry_price": 2418.7,
-        "current_price": 2085.0,
+        "current_price": 2084.5,
         "highest_price": 2418.7,
         "initial_stop": 1995.51,
         "trailing_stop": 1995.51,
@@ -22,7 +22,7 @@
     "TITAN.NS": {
         "entry_date": "2026-11-12",
         "entry_price": 4970.0,
-        "current_price": 4801.6,
+        "current_price": 4776.0,
         "highest_price": 4970.0,
         "initial_stop": 4425.21,
         "trailing_stop": 4425.21,
@@ -32,7 +32,7 @@
     "ULTRACEMCO.NS": {
         "entry_date": "2026-11-20",
         "entry_price": 12939.0,
-        "current_price": 11769.0,
+        "current_price": 11797.0,
         "highest_price": 12939.0,
         "initial_stop": 11385.21,
         "trailing_stop": 11385.21,
@@ -42,7 +42,7 @@
     "SBIN.NS": {
         "entry_date": "2026-11-23",
         "entry_price": 1165.1,
-        "current_price": 1093.8,
+        "current_price": 1092.0,
         "highest_price": 1165.1,
         "initial_stop": 1003.91,
         "trailing_stop": 1003.91,
@@ -52,7 +52,7 @@
     "TATACONSUM.NS": {
         "entry_date": "2026-11-26",
         "entry_price": 1185.8,
-        "current_price": 1134.4,
+        "current_price": 1140.0,
         "highest_price": 1185.8,
         "initial_stop": 1066.31,
         "trailing_stop": 1066.31,
@@ -62,7 +62,7 @@
     "IDFCFIRSTB.NS": {
         "entry_date": "2026-12-04",
         "entry_price": 86.9,
-        "current_price": 79.72,
+        "current_price": 80.13,
         "highest_price": 86.9,
         "initial_stop": 78.49,
         "trailing_stop": 78.49,
@@ -72,7 +72,7 @@
     "PNBHOUSING.NS": {
         "entry_date": "2026-12-04",
         "entry_price": 1177.0,
-        "current_price": 1085.0,
+        "current_price": 1087.0,
         "highest_price": 1177.0,
         "initial_stop": 1046.81,
         "trailing_stop": 1046.81,
@@ -82,7 +82,7 @@
     "ABBOTINDIA.NS": {
         "entry_date": "2026-12-04",
         "entry_price": 28470.0,
-        "current_price": 26950.0,
+        "current_price": 26900.0,
         "highest_price": 28470.0,
         "initial_stop": 26403.42,
         "trailing_stop": 26403.42,
@@ -92,7 +92,7 @@
     "HATSUN.NS": {
         "entry_date": "2026-12-08",
         "entry_price": 1192.7,
-        "current_price": 1017.2,
+        "current_price": 1013.1,
         "highest_price": 1192.7,
         "initial_stop": 1006.81,
         "trailing_stop": 1006.81,
@@ -102,7 +102,7 @@
     "NAUKRI.NS": {
         "entry_date": "2026-12-09",
         "entry_price": 1300.0,
-        "current_price": 1184.6,
+        "current_price": 1188.2,
         "highest_price": 1300.0,
         "initial_stop": 1181.42,
         "trailing_stop": 1181.42,
@@ -112,7 +112,7 @@
     "HCLTECH.NS": {
         "entry_date": "2026-12-11",
         "entry_price": 1604.6,
-        "current_price": 1387.7,
+        "current_price": 1394.0,
         "highest_price": 1604.6,
         "initial_stop": 1341.08,
         "trailing_stop": 1341.08,
@@ -122,7 +122,7 @@
     "ZENSARTECH.NS": {
         "entry_date": "2026-12-11",
         "entry_price": 609.45,
-        "current_price": 549.05,
+        "current_price": 548.85,
         "highest_price": 609.45,
         "initial_stop": 523.66,
         "trailing_stop": 523.66,
@@ -132,7 +132,7 @@
     "HINDUNILVR.NS": {
         "entry_date": "2026-12-12",
         "entry_price": 2220.0,
-        "current_price": 2123.0,
+        "current_price": 2125.0,
         "highest_price": 2220.0,
         "initial_stop": 2060.06,
         "trailing_stop": 2060.06,
@@ -142,27 +142,17 @@
     "TRIDENT.NS": {
         "entry_date": "2026-12-12",
         "entry_price": 27.9,
-        "current_price": 24.44,
+        "current_price": 24.46,
         "highest_price": 27.9,
         "initial_stop": 24.01,
         "trailing_stop": 24.01,
         "take_profit": 40.3,
         "confidence": 50.0
     },
-    "SUNPHARMA.NS": {
-        "entry_date": "2026-12-14",
-        "entry_price": 1991.0,
-        "current_price": 2140.3,
-        "highest_price": 2170.800048828125,
-        "initial_stop": 1814.67,
-        "trailing_stop": 2138.23,
-        "take_profit": 2545.5,
-        "confidence": 50.0
-    },
     "KFINTECH.NS": {
         "entry_date": "2026-12-14",
         "entry_price": 1016.0,
-        "current_price": 967.7,
+        "current_price": 964.35,
         "highest_price": 1016.0,
         "initial_stop": 916.3,
         "trailing_stop": 916.3,
@@ -172,7 +162,7 @@
     "HINDPETRO.NS": {
         "entry_date": "2026-12-16",
         "entry_price": 390.5,
-        "current_price": 392.4,
+        "current_price": 393.2,
         "highest_price": 393.25,
         "initial_stop": 379.48,
         "trailing_stop": 387.35,
@@ -182,7 +172,7 @@
     "BAJAJHLDNG.NS": {
         "entry_date": "2026-12-16",
         "entry_price": 11972.0,
-        "current_price": 11375.0,
+        "current_price": 11376.0,
         "highest_price": 11972.0,
         "initial_stop": 10842.95,
         "trailing_stop": 10842.95,
@@ -192,7 +182,7 @@
     "BHARATFORG.NS": {
         "entry_date": "2026-12-16",
         "entry_price": 1975.0,
-        "current_price": 1840.4,
+        "current_price": 1840.9,
         "highest_price": 1975.0,
         "initial_stop": 1819.46,
         "trailing_stop": 1819.46,
@@ -202,7 +192,7 @@
     "ENDURANCE.NS": {
         "entry_date": "2026-12-16",
         "entry_price": 3022.3,
-        "current_price": 2854.4,
+        "current_price": 2856.7,
         "highest_price": 3022.3,
         "initial_stop": 2563.82,
         "trailing_stop": 2563.82,
@@ -212,7 +202,7 @@
     "ABB.NS": {
         "entry_date": "2026-12-17",
         "entry_price": 7540.0,
-        "current_price": 7572.5,
+        "current_price": 7570.0,
         "highest_price": 7581.0,
         "initial_stop": 6708.82,
         "trailing_stop": 7467.24,
@@ -222,7 +212,7 @@
     "BAJFINANCE.NS": {
         "entry_date": "2026-12-18",
         "entry_price": 1088.0,
-        "current_price": 1071.4,
+        "current_price": 1075.0,
         "highest_price": 1088.0,
         "initial_stop": 1000.65,
         "trailing_stop": 1000.65,
@@ -232,7 +222,7 @@
     "BANKBARODA.NS": {
         "entry_date": "2026-12-18",
         "entry_price": 303.0,
-        "current_price": 292.95,
+        "current_price": 294.5,
         "highest_price": 303.0,
         "initial_stop": 259.65,
         "trailing_stop": 259.65,
@@ -242,7 +232,7 @@
     "FEDERALBNK.NS": {
         "entry_date": "2026-12-18",
         "entry_price": 343.0,
-        "current_price": 342.3,
+        "current_price": 341.1,
         "highest_price": 343.0,
         "initial_stop": 322.08,
         "trailing_stop": 322.08,
@@ -252,7 +242,7 @@
     "COROMANDEL.NS": {
         "entry_date": "2026-12-18",
         "entry_price": 2120.0,
-        "current_price": 2076.4,
+        "current_price": 2072.2,
         "highest_price": 2120.0,
         "initial_stop": 1953.43,
         "trailing_stop": 1953.43,
@@ -262,7 +252,7 @@
     "FACT.NS": {
         "entry_date": "2026-12-18",
         "entry_price": 815.65,
-        "current_price": 803.65,
+        "current_price": 803.45,
         "highest_price": 815.6500244140625,
         "initial_stop": 790.21,
         "trailing_stop": 803.41,
@@ -272,7 +262,7 @@
     "NH.NS": {
         "entry_date": "2026-12-21",
         "entry_price": 1943.0,
-        "current_price": 1971.1,
+        "current_price": 1967.2,
         "highest_price": 1986.800048828125,
         "initial_stop": 1857.64,
         "trailing_stop": 1956.99,
@@ -282,7 +272,7 @@
     "CIPLA.NS": {
         "entry_date": "2026-12-21",
         "entry_price": 1589.5,
-        "current_price": 1535.8,
+        "current_price": 1536.6,
         "highest_price": 1589.5,
         "initial_stop": 1387.81,
         "trailing_stop": 1387.81,
@@ -292,7 +282,7 @@
     "INDUSINDBK.NS": {
         "entry_date": "2026-12-21",
         "entry_price": 1015.45,
-        "current_price": 1018.3,
+        "current_price": 1015.2,
         "highest_price": 1018.2999877929688,
         "initial_stop": 911.51,
         "trailing_stop": 1003.02,
@@ -302,7 +292,7 @@
     "OBEROIRLTY.NS": {
         "entry_date": "2026-12-21",
         "entry_price": 1840.3,
-        "current_price": 1754.6,
+        "current_price": 1760.0,
         "highest_price": 1840.3,
         "initial_stop": 1728.83,
         "trailing_stop": 1728.83,
@@ -312,7 +302,7 @@
     "DELHIVERY.NS": {
         "entry_date": "2026-12-21",
         "entry_price": 472.7,
-        "current_price": 460.2,
+        "current_price": 459.15,
         "highest_price": 472.7,
         "initial_stop": 434.67,
         "trailing_stop": 434.67,
@@ -322,7 +312,7 @@
     "GRANULES.NS": {
         "entry_date": "2026-12-21",
         "entry_price": 872.05,
-        "current_price": 845.3,
+        "current_price": 844.6,
         "highest_price": 872.05,
         "initial_stop": 769.38,
         "trailing_stop": 769.38,
@@ -332,37 +322,17 @@
     "DRREDDY.NS": {
         "entry_date": "2026-12-21",
         "entry_price": 1327.0,
-        "current_price": 1335.9,
+        "current_price": 1329.5,
         "highest_price": 1345.0,
         "initial_stop": 1263.59,
         "trailing_stop": 1324.82,
         "take_profit": 1562.64,
         "confidence": 50.0
     },
-    "LUPIN.NS": {
-        "entry_date": "2026-12-21",
-        "entry_price": 2168.7,
-        "current_price": 2130.1,
-        "highest_price": 2168.7,
-        "initial_stop": 2123.46,
-        "trailing_stop": 2123.46,
-        "take_profit": 3245.56,
-        "confidence": 50.0
-    },
-    "APARINDS.NS": {
-        "entry_date": "2026-12-22",
-        "entry_price": 15200.0,
-        "current_price": 15031.0,
-        "highest_price": 15202.0,
-        "initial_stop": 14109.19,
-        "trailing_stop": 14973.89,
-        "take_profit": 24478.35,
-        "confidence": 50.0
-    },
     "MIDHANI.NS": {
         "entry_date": "2026-12-22",
         "entry_price": 402.05,
-        "current_price": 394.4,
+        "current_price": 393.9,
         "highest_price": 402.05,
         "initial_stop": 384.63,
         "trailing_stop": 384.63,
@@ -372,7 +342,7 @@
     "BIOCON.NS": {
         "entry_date": "2026-12-23",
         "entry_price": 432.2,
-        "current_price": 421.7,
+        "current_price": 418.9,
         "highest_price": 432.2,
         "initial_stop": 383.06,
         "trailing_stop": 383.06,
@@ -382,41 +352,51 @@
     "BEL.NS": {
         "entry_date": "2026-12-24",
         "entry_price": 410.9,
-        "current_price": 411.1,
-        "highest_price": 411.1000061035156,
+        "current_price": 412.4,
+        "highest_price": 412.3999938964844,
         "initial_stop": 400.18,
-        "trailing_stop": 404.93,
+        "trailing_stop": 406.21,
         "take_profit": 612.03,
         "confidence": 50.0
     },
     "LICHSGFIN.NS": {
         "entry_date": "2026-12-24",
         "entry_price": 569.4,
-        "current_price": 569.85,
-        "highest_price": 569.8499755859375,
+        "current_price": 572.0,
+        "highest_price": 572.0,
         "initial_stop": 538.66,
-        "trailing_stop": 561.3,
+        "trailing_stop": 563.42,
         "take_profit": 733.74,
         "confidence": 50.0
     },
     "INDOCO.NS": {
         "entry_date": "2026-12-24",
         "entry_price": 249.59,
-        "current_price": 249.23,
-        "highest_price": 249.59,
+        "current_price": 250.39,
+        "highest_price": 250.38999938964844,
         "initial_stop": 226.66,
-        "trailing_stop": 226.66,
+        "trailing_stop": 246.63,
         "take_profit": 389.48,
         "confidence": 50.0
     },
     "JUBLINGREA.NS": {
         "entry_date": "2026-12-24",
         "entry_price": 661.0,
-        "current_price": 660.5,
-        "highest_price": 661.0,
+        "current_price": 662.4,
+        "highest_price": 662.4000244140625,
         "initial_stop": 633.1,
-        "trailing_stop": 633.1,
+        "trailing_stop": 652.46,
         "take_profit": 1085.59,
+        "confidence": 50.0
+    },
+    "POLYMED.NS": {
+        "entry_date": "2026-12-24",
+        "entry_price": 1928.0,
+        "current_price": 1970.3,
+        "highest_price": 1970.300048828125,
+        "initial_stop": 1604.6,
+        "trailing_stop": 1940.73,
+        "take_profit": 2129.81,
         "confidence": 50.0
     }
 }
