@@ -398,5 +398,15 @@
         "trailing_stop": 1940.73,
         "take_profit": 2129.81,
         "confidence": 50.0
+    },
+    "APARINDS.NS": {
+        "entry_date": "2026-12-24",
+        "entry_price": 15200.0,
+        "current_price": 14960.0,
+        "highest_price": 15200.0,
+        "initial_stop": 14110.96,
+        "trailing_stop": 14110.96,
+        "take_profit": 24478.35,
+        "confidence": 50.0
     }
 }
