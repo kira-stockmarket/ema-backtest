@@ -378,5 +378,25 @@
         "trailing_stop": 292.74,
         "take_profit": 407.32,
         "confidence": 50.0
+    },
+    "LICHSGFIN.NS": {
+        "entry_date": "2026-12-28",
+        "entry_price": 572.0,
+        "current_price": 562.5,
+        "highest_price": 572.0,
+        "initial_stop": 538.63,
+        "trailing_stop": 538.63,
+        "take_profit": 736.34,
+        "confidence": 50.0
+    },
+    "JUBLINGREA.NS": {
+        "entry_date": "2026-12-28",
+        "entry_price": 662.4,
+        "current_price": 641.65,
+        "highest_price": 662.4,
+        "initial_stop": 633.23,
+        "trailing_stop": 633.23,
+        "take_profit": 1086.99,
+        "confidence": 50.0
     }
 }
