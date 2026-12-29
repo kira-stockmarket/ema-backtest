@@ -398,5 +398,15 @@
         "trailing_stop": 633.23,
         "take_profit": 1086.99,
         "confidence": 50.0
+    },
+    "YESBANK.NS": {
+        "entry_date": "2026-12-29",
+        "entry_price": 21.2,
+        "current_price": 21.2,
+        "highest_price": 21.200000762939453,
+        "initial_stop": 19.98,
+        "trailing_stop": 20.88,
+        "take_profit": 39.27,
+        "confidence": 50.0
     }
 }
