@@ -418,5 +418,15 @@
         "trailing_stop": 4040.09,
         "take_profit": 5404.53,
         "confidence": 50.0
+    },
+    "ITC.NS": {
+        "entry_date": "2026-12-30",
+        "entry_price": 297.2,
+        "current_price": 293.1,
+        "highest_price": 297.2,
+        "initial_stop": 292.57,
+        "trailing_stop": 292.57,
+        "take_profit": 407.32,
+        "confidence": 50.0
     }
 }
