@@ -428,5 +428,45 @@
         "trailing_stop": 20.7,
         "take_profit": 39.09,
         "confidence": 50.0
+    },
+    "BAJFINANCE.NS": {
+        "entry_date": "2026-12-31",
+        "entry_price": 1115.4,
+        "current_price": 1104.1,
+        "highest_price": 1115.4,
+        "initial_stop": 1004.25,
+        "trailing_stop": 1004.25,
+        "take_profit": 1584.39,
+        "confidence": 50.0
+    },
+    "POWERGRID.NS": {
+        "entry_date": "2026-12-31",
+        "entry_price": 273.7,
+        "current_price": 272.9,
+        "highest_price": 273.7,
+        "initial_stop": 267.29,
+        "trailing_stop": 267.29,
+        "take_profit": 413.51,
+        "confidence": 50.0
+    },
+    "FEDERALBNK.NS": {
+        "entry_date": "2026-12-31",
+        "entry_price": 345.0,
+        "current_price": 343.25,
+        "highest_price": 345.0,
+        "initial_stop": 323.09,
+        "trailing_stop": 323.09,
+        "take_profit": 423.15,
+        "confidence": 50.0
+    },
+    "POLYMED.NS": {
+        "entry_date": "2026-12-31",
+        "entry_price": 1887.7,
+        "current_price": 1935.5,
+        "highest_price": 1935.5,
+        "initial_stop": 1618.71,
+        "trailing_stop": 1906.46,
+        "take_profit": 2175.95,
+        "confidence": 50.0
     }
 }
