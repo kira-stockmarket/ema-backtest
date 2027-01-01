@@ -458,5 +458,15 @@
         "trailing_stop": 426.7,
         "take_profit": 589.5,
         "confidence": 50.0
+    },
+    "AJANTPHARM.NS": {
+        "entry_date": "2027-01-01",
+        "entry_price": 3326.8,
+        "current_price": 3265.4,
+        "highest_price": 3326.8,
+        "initial_stop": 3212.47,
+        "trailing_stop": 3212.47,
+        "take_profit": 4335.15,
+        "confidence": 50.0
     }
 }
